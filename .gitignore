@@ -1,0 +1,35 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Data (不上传任何原始/清洗后/样本数据)
+data/
+raw_data/
+outputs/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.xlsx
+*.zip
+*.sql
+*.sqlite
+*.db
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Misc
+*.log
